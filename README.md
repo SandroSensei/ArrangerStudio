@@ -12,6 +12,9 @@ Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e
 (circa 100 MB). Scompattalo dove vuoi (per esempio in Documenti) e avvia `ArrangerStudio.exe`: non serve
 installare niente. Le istruzioni complete sono nel file `LEGGIMI.txt` dentro lo zip.
 
+Al primo avvio il programma mostra il **codice del tuo PC**: mandalo a Sandro Folco (il pulsante "Scrivi l'email"
+prepara il messaggio) e riceverai il **codice di attivazione** gratuito da incollare nella stessa finestra.
+
 Il programma non ha una firma digitale: Windows può mostrare "PC protetto da Windows". Premi
 "Ulteriori informazioni" e poi "Esegui comunque".
 
