@@ -1,0 +1,28 @@
+ArrangerStudio - licenza d'uso della versione di prova
+=====================================================
+
+Copyright (c) 2026 Sandro Folco. Tutti i diritti riservati.
+
+ArrangerStudio è distribuito gratuitamente come versione di prova. Scaricandolo o usandolo accetti
+queste condizioni.
+
+1. Puoi usare ArrangerStudio gratuitamente, a casa e dal vivo, su tutti i computer che vuoi.
+
+2. Non puoi:
+   - venderlo, noleggiarlo o includerlo in un altro prodotto;
+   - ridistribuirlo o pubblicarlo altrove senza il permesso dell'autore (chi lo vuole provare può
+     scaricarlo dalla pagina ufficiale, https://github.com/SandroSensei/ArrangerStudio/releases);
+   - decompilarlo, disassemblarlo o modificarlo, salvo dove la legge lo consente comunque.
+
+3. I componenti di terze parti compresi nel pacchetto (il SoundFont GeneralUser GS, le librerie software)
+   restano dei loro autori e seguono le loro licenze: vedi CREDITI E LICENZE.txt.
+
+4. Stili, brani MIDI e plugin VST che usi con ArrangerStudio sono tuoi o dei loro produttori: sei tu a
+   doverne avere i diritti. Gli stili creati da un brano MIDI sono per uso personale.
+
+5. È una versione di prova, fornita "così com'è", senza garanzie di alcun tipo. L'autore non risponde di
+   danni, perdite di dati o malfunzionamenti dovuti al suo uso.
+
+6. L'autore può cambiare queste condizioni nelle versioni successive.
+
+Segnalazioni e suggerimenti: https://github.com/SandroSensei/ArrangerStudio/issues
