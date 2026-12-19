@@ -6,6 +6,13 @@ su una tastiera MIDI, con intro, variazioni Main A-D, fill, break ed ending.
 Questa pagina contiene solo le **versioni da scaricare** (il codice non è pubblico). È gratuito ed è una
 versione di prova: vedi [LICENZA.txt](LICENZA.txt).
 
+## Guida video
+
+[![Guarda la guida video di ArrangerStudio su YouTube](https://img.youtube.com/vi/P7jx3TsS2eQ/hqdefault.jpg)](https://youtu.be/P7jx3TsS2eQ)
+
+**[Guarda la guida su YouTube](https://youtu.be/P7jx3TsS2eQ)** (circa 7 minuti e mezzo): come scaricarlo e attivarlo,
+configurare audio, MIDI e strumenti VST, suonare con gli stili e creare uno stile da un brano MIDI.
+
 ## Scarica
 
 Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio-prova.zip`
