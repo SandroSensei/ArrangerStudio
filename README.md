@@ -1,64 +1,103 @@
 # ArrangerStudio
 
-Un arranger per Windows: suona gli **stili Yamaha** (`.sty`, `.prs`, `.sst`...) seguendo gli accordi che suoni
-su una tastiera MIDI, con intro, variazioni Main A-D, fill, break ed ending.
+🇮🇹 [Leggi in italiano](README.it.md)
 
-Questa pagina contiene solo le **versioni da scaricare** (il codice non è pubblico). È gratuito ed è una
-versione di prova: vedi [LICENZA.txt](LICENZA.txt).
+An arranger for Windows: it plays **Yamaha styles** (`.sty`, `.prs`, `.sst`...) following the chords you play
+on a MIDI keyboard, with intros, Main A-D variations, fills, breaks and endings.
 
-## Guida video
+This page only holds the **versions to download** (the source code is not public). ArrangerStudio is free and is
+a trial version: see [License](#license).
 
-[![Guarda la guida video di ArrangerStudio su YouTube](https://img.youtube.com/vi/P7jx3TsS2eQ/hqdefault.jpg)](https://youtu.be/P7jx3TsS2eQ)
+> **The program is in Italian for now.** Most of the buttons you need to play are the usual ones (INTRO, MAIN A-D,
+> ENDING, START/STOP, TEMPO, TRANSPOSE, MIXER). The others are translated in [Italian buttons](#italian-buttons).
 
-**[Guarda la guida su YouTube](https://youtu.be/P7jx3TsS2eQ)** (circa 7 minuti e mezzo): come scaricarlo e attivarlo,
-configurare audio, MIDI e strumenti VST, suonare con gli stili e creare uno stile da un brano MIDI.
+## Video guide
 
-## Scarica
+[![Watch the ArrangerStudio video guide on YouTube](https://img.youtube.com/vi/P7jx3TsS2eQ/hqdefault.jpg)](https://youtu.be/P7jx3TsS2eQ)
 
-Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio-prova.zip`
-(circa 100 MB; versione attuale: **0.9.4**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
-Scompattalo dove vuoi (per esempio in Documenti) e avvia `ArrangerStudio.exe`: non serve
-installare niente. Le istruzioni complete sono nel file `LEGGIMI.txt` dentro lo zip.
+**[Watch the guide on YouTube](https://youtu.be/P7jx3TsS2eQ)** (about seven and a half minutes, in Italian): how to
+download and activate the program, set up audio, MIDI and VST instruments, play with styles and create a style from
+a MIDI song.
 
-Al primo avvio il programma mostra il **codice del tuo PC**: mandalo a Sandro Folco (il pulsante "Scrivi l'email"
-prepara il messaggio) e riceverai il **codice di attivazione** gratuito da incollare nella stessa finestra.
+## Download
 
-Il programma non ha una firma digitale: Windows può mostrare "PC protetto da Windows". Premi
-"Ulteriori informazioni" e poi "Esegui comunque".
+Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio-prova.zip`
+(about 100 MB; current version: **0.9.4**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Unzip it wherever you like (for example in Documents) and start `ArrangerStudio.exe`: there is nothing to install.
 
-## Cosa fa
+The first time you start it, the program shows **your PC code**. Send it to Sandro Folco (the "Scrivi l'email" button
+prepares the message) and you will receive a free **activation code**: paste it in the same window and click "Attiva".
+You only need to do this once for each PC.
 
-- Riconosce gli accordi dalla tastiera MIDI (tastiera intera o split), con il cambio sul battito.
-- Intro, Main A-D con i fill, Break con la velocity, Ending, Sync Start, Transpose e Tempo.
-- Suoni compresi: il SoundFont GeneralUser GS (tutti gli strumenti General MIDI e i kit di batteria), con
-  EQ, compressione, chorus, amplificatore per le chitarre e rotary per l'organo.
-- **SoundFont personali**: aggiungi i tuoi file `.sf2` in ordine di priorità; quello che manca lo suona GeneralUser GS.
-- **Strumenti VST3 facoltativi**: per ogni famiglia di strumenti (batteria, basso, pianoforte, chitarre,
-  archi, pad, fiati...) puoi scegliere un tuo plugin, per esempio Kontakt con le tue librerie. Con «Solo stile»
-  uno stile può avere un plugin, un kit o un suono tutto suo.
-- Elenco stili con ricerca (nome, cartella o BPM), categorie, Preferiti e Recenti, usabile anche col dito.
-- Mixer per parte, salvato per ogni stile.
-- **Stile da un brano MIDI**: apre un `.mid` o `.kar`, riconosce sezioni, accordi e strumenti e crea uno
-  stile fedele al brano o generico.
+The program is not digitally signed, so Windows may show "Windows protected your PC". Click "More info" and then
+"Run anyway".
 
-Gli stili non sono compresi: usa i tuoi.
+## Getting started
 
-## Requisiti
+1. Connect your MIDI keyboard and switch it on **before** you start the program.
+2. At the top of the window, choose your keyboard ("Tastiera MIDI") and your audio output ("Uscita audio"). If you have
+   an ASIO driver, choose it: the latency is lower.
+3. Click "Aggiungi" under the style list to add your own style files, or "Cartella" to add a whole folder. Styles are
+   not included.
+4. Pick a style and play a chord: the band starts with you.
 
-- Windows 10 o 11 a 64 bit, 4 GB di RAM (di più con VST campionati)
-- una tastiera MIDI (per provare basta la tastiera del PC)
-- una scheda audio; con un driver ASIO la latenza è più bassa
+## Features
 
-## Segnalazioni
+- Recognizes chords from your MIDI keyboard (full keyboard or split) and changes chord on the beat.
+- Intro, Main A-D with fills, Break triggered by velocity, Ending, Sync Start, Transpose and Tempo.
+- Sounds included: the GeneralUser GS SoundFont (all the General MIDI instruments and the drum kits), with EQ,
+  compression, chorus, a guitar amp and a rotary speaker for the organ.
+- **Your own SoundFonts**: add your `.sf2` files in order of priority; GeneralUser GS plays whatever is missing.
+- **Optional VST3 instruments**: for each instrument family (drums, bass, piano, guitars, strings, pads, winds...) you
+  can choose one of your plugins, for example Kontakt with your libraries. With "Solo stile" (this style only), a style
+  can have its own plugin, kit or sound.
+- Style list with search (name, folder or BPM), categories, Favorites and Recent. It also works by touch.
+- A mixer for each part, saved for every style.
+- **Style from a MIDI song**: opens a `.mid` or `.kar` file, recognizes its sections, chords and instruments, and
+  creates a style that is either faithful to the song or generic.
 
-Problemi e suggerimenti nella pagina **[Issues](https://github.com/SandroSensei/ArrangerStudio/issues)**.
-Se l'audio si ferma per un errore, allega il file `%TEMP%\ArrangerStudio.log`.
+## Italian buttons
 
-## Crediti
+| In the program | Meaning |
+|---|---|
+| Tastiera MIDI / Uscita audio | MIDI keyboard / Audio output |
+| Pannello ASIO | ASIO driver panel (buffer and latency) |
+| Attiva / Esci | Activate / Exit |
+| Cerca stile o BPM | Search by style or BPM |
+| Preferiti / Recenti / Tutti | Favorites / Recent / All |
+| Aggiungi / Cartella / Elimina | Add files / Add a folder / Delete |
+| Cartella stili Yamaha | Choose your Yamaha styles folder |
+| Stile da un brano MIDI | Create a style from a MIDI song |
+| Accordi: Tastiera intera / Split | Chords: full keyboard / split |
+| Confine | Split point |
+| Cambio: Subito / Al battito / Al mezzo battito | Chord change: at once / on the beat / on the half beat |
+| Break: Con la velocity, da | Break: triggered by velocity, from |
+| Effetti | Effects |
+| Solo stile (VST window) | This style only |
 
-Suoni: GeneralUser GS di S. Christian Collins. Componenti: NAudio, Material Design In XAML Toolkit,
-CommunityToolkit.Mvvm, VST 3 SDK. Dettagli in [CREDITI E LICENZE.txt](CREDITI%20E%20LICENZE.txt).
+## Requirements
 
-Yamaha, Kontakt e VST sono marchi dei rispettivi proprietari; ArrangerStudio non è affiliato con loro.
+- Windows 10 or 11, 64-bit, 4 GB of RAM (more with sampled VST instruments)
+- a MIDI keyboard (the PC keyboard is enough to try it)
+- a sound card; with an ASIO driver the latency is lower
+
+## Feedback
+
+Please report problems and suggestions on the **[Issues](https://github.com/SandroSensei/ArrangerStudio/issues)** page,
+in English or Italian. If the audio stops because of an error, attach the file `%TEMP%\ArrangerStudio.log`.
+
+## License
+
+You can use ArrangerStudio for free, at home and live, on as many computers as you like. You may not sell it, rent it,
+include it in another product, republish it elsewhere without permission, or decompile or modify it, except where the
+law allows it. It is provided "as is", without any warranty. This is only a summary: the full terms are in
+[LICENZA.txt](LICENZA.txt) (in Italian).
+
+## Credits
+
+Sounds: GeneralUser GS by S. Christian Collins. Components: NAudio, Material Design In XAML Toolkit,
+CommunityToolkit.Mvvm, VST 3 SDK. Details in [CREDITI E LICENZE.txt](CREDITI%20E%20LICENZE.txt).
+
+Yamaha, Kontakt and VST are trademarks of their respective owners; ArrangerStudio is not affiliated with them.
 
 © 2026 Sandro Folco
