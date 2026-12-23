@@ -18,7 +18,7 @@ configurare audio, MIDI e strumenti VST, suonare con gli stili e creare uno stil
 ## Scarica
 
 Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio-prova.zip`
-(circa 100 MB; versione attuale: **0.9.4**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+(circa 100 MB; versione attuale: **0.9.5**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Scompattalo dove vuoi (per esempio in Documenti) e avvia `ArrangerStudio.exe`: non serve
 installare niente. Le istruzioni complete sono nel file `LEGGIMI.txt` dentro lo zip.
 
@@ -31,7 +31,7 @@ Il programma non ha una firma digitale: Windows può mostrare "PC protetto da Wi
 ## Cosa fa
 
 - Riconosce gli accordi dalla tastiera MIDI (tastiera intera o split), con il cambio sul battito.
-- Intro, Main A-D con i fill, Break con la velocity, Ending, Sync Start, Transpose e Tempo.
+- Intro, Main A-D con un fill ciascuna (premi di nuovo la Main che suona per sentirlo), Break con la velocity, Ending, Sync Start, Transpose e Tempo.
 - Suoni compresi: il SoundFont GeneralUser GS (tutti gli strumenti General MIDI e i kit di batteria), con
   EQ, compressione, chorus, amplificatore per le chitarre e rotary per l'organo.
 - **SoundFont personali**: aggiungi i tuoi file `.sf2` in ordine di priorità; quello che manca lo suona GeneralUser GS.
@@ -43,7 +43,8 @@ Il programma non ha una firma digitale: Windows può mostrare "PC protetto da Wi
 - **Stile da un brano MIDI**: apre un `.mid` o `.kar`, riconosce sezioni, accordi e strumenti e crea uno
   stile fedele al brano o generico.
 
-Gli stili non sono compresi: usa i tuoi.
+Sono compresi tre stili dimostrativi originali (Pop, Ballad e Bossa) per provare subito. Gli stili Yamaha non sono
+compresi: usa i tuoi.
 
 ## Requisiti
 

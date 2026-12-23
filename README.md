@@ -22,7 +22,7 @@ a MIDI song.
 ## Download
 
 Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio-prova.zip`
-(about 100 MB; current version: **0.9.4**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+(about 100 MB; current version: **0.9.5**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Unzip it wherever you like (for example in Documents) and start `ArrangerStudio.exe`: there is nothing to install.
 
 The first time you start it, the program shows **your PC code**. Send it to Sandro Folco (the "Scrivi l'email" button
@@ -37,14 +37,15 @@ The program is not digitally signed, so Windows may show "Windows protected your
 1. Connect your MIDI keyboard and switch it on **before** you start the program.
 2. At the top of the window, choose your keyboard ("Tastiera MIDI") and your audio output ("Uscita audio"). If you have
    an ASIO driver, choose it: the latency is lower.
-3. Click "Aggiungi" under the style list to add your own style files, or "Cartella" to add a whole folder. Styles are
-   not included.
+3. Click "Aggiungi" under the style list to add your own style files, or "Cartella" to add a whole folder. Yamaha
+   styles are not included, but three demo styles let you try the program right away.
 4. Pick a style and play a chord: the band starts with you.
 
 ## Features
 
 - Recognizes chords from your MIDI keyboard (full keyboard or split) and changes chord on the beat.
-- Intro, Main A-D with fills, Break triggered by velocity, Ending, Sync Start, Transpose and Tempo.
+- Intro, Main A-D with a fill for each one (press the playing Main again to hear it), Break triggered by velocity, Ending, Sync Start, Transpose and Tempo.
+- Three original demo styles included (Pop, Ballad and Bossa). Yamaha styles are not included: use your own.
 - Sounds included: the GeneralUser GS SoundFont (all the General MIDI instruments and the drum kits), with EQ,
   compression, chorus, a guitar amp and a rotary speaker for the organ.
 - **Your own SoundFonts**: add your `.sf2` files in order of priority; GeneralUser GS plays whatever is missing.
