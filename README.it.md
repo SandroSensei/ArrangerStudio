@@ -17,8 +17,8 @@ configurare audio, MIDI e strumenti VST, suonare con gli stili e creare uno stil
 
 ## Scarica
 
-Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_0.9.6.zip`
-(circa 100 MB; versione attuale: **0.9.6**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_0.9.7.zip`
+(circa 100 MB; versione attuale: **0.9.7**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Scompattalo dove vuoi (per esempio in Documenti) e avvia `ArrangerStudio.exe`: non serve
 installare niente. Le istruzioni complete sono nel file `LEGGIMI.txt` dentro lo zip.
 
@@ -41,7 +41,7 @@ Il programma non ha una firma digitale: Windows può mostrare "PC protetto da Wi
   archi, pad, fiati...) puoi scegliere un tuo plugin, per esempio Kontakt con le tue librerie. Con «Solo stile»
   uno stile può avere un plugin, un kit o un suono tutto suo.
 - Elenco stili con ricerca (nome, cartella o BPM), categorie, Preferiti e Recenti, usabile anche col dito.
-- Mixer per parte, salvato per ogni stile.
+- Mixer per parte, salvato per ogni stile, con il volume della melodia. I cursori si trascinano anche col dito.
 - **Stile da un brano MIDI**: apre un `.mid` o `.kar`, riconosce sezioni, accordi e strumenti e crea uno
   stile fedele al brano o generico.
 

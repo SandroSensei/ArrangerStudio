@@ -21,8 +21,8 @@ a MIDI song.
 
 ## Download
 
-Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_0.9.6.zip`
-(about 100 MB; current version: **0.9.6**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_0.9.7.zip`
+(about 100 MB; current version: **0.9.7**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Unzip it wherever you like (for example in Documents) and start `ArrangerStudio.exe`: there is nothing to install.
 
 The first time you start it, the program shows **your PC code**. Send it to Sandro Folco (the "Scrivi l'email" button
@@ -55,7 +55,7 @@ The program is not digitally signed, so Windows may show "Windows protected your
   can choose one of your plugins, for example Kontakt with your libraries. With "Solo stile" (this style only), a style
   can have its own plugin, kit or sound.
 - Style list with search (name, folder or BPM), categories, Favorites and Recent. It also works by touch.
-- A mixer for each part, saved for every style.
+- A mixer for each part, saved for every style, with the melody volume too. The sliders work by touch.
 - **Style from a MIDI song**: opens a `.mid` or `.kar` file, recognizes its sections, chords and instruments, and
   creates a style that is either faithful to the song or generic.
 
