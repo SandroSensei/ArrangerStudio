@@ -21,8 +21,8 @@ a MIDI song.
 
 ## Download
 
-Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_0.9.7.zip`
-(about 100 MB; current version: **0.9.7**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_0.9.8.zip`
+(about 100 MB; current version: **0.9.8**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Unzip it wherever you like (for example in Documents) and start `ArrangerStudio.exe`: there is nothing to install.
 
 The first time you start it, the program shows **your PC code**. Send it to Sandro Folco (the "Scrivi l'email" button
@@ -44,8 +44,8 @@ The program is not digitally signed, so Windows may show "Windows protected your
 ## Features
 
 - Recognizes chords from your MIDI keyboard (full keyboard or split) and changes chord on the beat.
-- Intro, Main A-D with a fill for each one (press the playing Main again to hear it), Break triggered by velocity, Ending, Sync Start, Transpose and Tempo.
-- **Melody**: if your MIDI keyboard has no sounds of its own, it can play one of 128 General MIDI sounds along with
+- Intro, Main A-D with a fill for each one (press the playing Main again to hear it), Break triggered by velocity, Ending, Sync Start (which you can turn off), Transpose and Tempo.
+- **Melody**: if your MIDI keyboard has no sounds of its own, it can play one of 128 General MIDI sounds or your own VST3 plugin along with
   the style, on the right side of the split or on the whole keyboard, with sustain pedal, pitch bend and modulation.
 - Three original demo styles included (Pop, Ballad and Bossa). Yamaha styles are not included: use your own.
 - Sounds included: the GeneralUser GS SoundFont (all the General MIDI instruments and the drum kits), with EQ,

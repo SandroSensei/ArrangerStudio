@@ -17,8 +17,8 @@ configurare audio, MIDI e strumenti VST, suonare con gli stili e creare uno stil
 
 ## Scarica
 
-Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_0.9.7.zip`
-(circa 100 MB; versione attuale: **0.9.7**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_0.9.8.zip`
+(circa 100 MB; versione attuale: **0.9.8**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Scompattalo dove vuoi (per esempio in Documenti) e avvia `ArrangerStudio.exe`: non serve
 installare niente. Le istruzioni complete sono nel file `LEGGIMI.txt` dentro lo zip.
 
@@ -31,8 +31,8 @@ Il programma non ha una firma digitale: Windows può mostrare "PC protetto da Wi
 ## Cosa fa
 
 - Riconosce gli accordi dalla tastiera MIDI (tastiera intera o split), con il cambio sul battito.
-- Intro, Main A-D con un fill ciascuna (premi di nuovo la Main che suona per sentirlo), Break con la velocity, Ending, Sync Start, Transpose e Tempo.
-- **Melodia**: se la tua tastiera MIDI non ha suoni suoi, può suonare uno dei 128 suoni General MIDI insieme allo
+- Intro, Main A-D con un fill ciascuna (premi di nuovo la Main che suona per sentirlo), Break con la velocity, Ending, Sync Start (che si può spegnere), Transpose e Tempo.
+- **Melodia**: se la tua tastiera MIDI non ha suoni suoi, può suonare uno dei 128 suoni General MIDI o un tuo plugin VST3 insieme allo
   stile, solo a destra dello split o su tutta la tastiera, con pedale, pitch bend e modulazione.
 - Suoni compresi: il SoundFont GeneralUser GS (tutti gli strumenti General MIDI e i kit di batteria), con
   EQ, compressione, chorus, amplificatore per le chitarre e rotary per l'organo.
