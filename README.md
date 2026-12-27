@@ -13,6 +13,11 @@ a trial version: see [License](#license).
 > **The program is in Italian for now.** Most of the buttons you need to play are the usual ones (INTRO, MAIN A-D,
 > ENDING, START/STOP, TEMPO, TRANSPOSE, MIXER). The others are translated in [Italian buttons](#italian-buttons).
 
+## Quick guide (PDF)
+
+From the first start to your first chord, mostly with pictures. It translates the Italian buttons too:
+**[English](https://www.arrangerstudio.it/guide/arrangerstudio-guide-en.pdf)** · **[中文](https://www.arrangerstudio.it/guide/arrangerstudio-guide-zh.pdf)** · **[Italiano](https://www.arrangerstudio.it/guide/arrangerstudio-guida-it.pdf)**
+
 ## Video guide
 
 [![Watch the ArrangerStudio video guide on YouTube](https://img.youtube.com/vi/P7jx3TsS2eQ/hqdefault.jpg)](https://youtu.be/P7jx3TsS2eQ)

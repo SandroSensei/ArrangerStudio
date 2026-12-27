@@ -10,6 +10,11 @@ su una tastiera MIDI, con intro, variazioni Main A-D, fill, break ed ending.
 Questa pagina contiene solo le **versioni da scaricare** (il codice non è pubblico). È gratuito ed è una
 versione di prova: vedi [LICENZA.txt](LICENZA.txt).
 
+## Guida rapida (PDF)
+
+Dal primo avvio al primo accordo, soprattutto con le immagini:
+**[Italiano](https://www.arrangerstudio.it/guide/arrangerstudio-guida-it.pdf)** · **[English](https://www.arrangerstudio.it/guide/arrangerstudio-guide-en.pdf)** · **[中文](https://www.arrangerstudio.it/guide/arrangerstudio-guide-zh.pdf)**
+
 ## Guida video
 
 [![Guarda la guida video di ArrangerStudio su YouTube](https://img.youtube.com/vi/P7jx3TsS2eQ/hqdefault.jpg)](https://youtu.be/P7jx3TsS2eQ)
