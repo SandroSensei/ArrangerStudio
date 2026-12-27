@@ -28,13 +28,16 @@ a MIDI song.
 
 ## Download
 
-Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_0.9.8.zip`
-(about 100 MB; current version: **0.9.8**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_0.9.9.zip`
+(about 100 MB; current version: **0.9.9**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Unzip it wherever you like (for example in Documents) and start `ArrangerStudio.exe`: there is nothing to install.
 
-The first time you start it, the program shows **your PC code**. Send it to Sandro Folco (the "Scrivi l'email" button
-prepares the message) and you will receive a free **activation code**: paste it in the same window and click "Attiva".
-You only need to do this once for each PC.
+For **15 days** the whole program works without a code. After that you need an **activation code**, free for now: click
+"Prova gratuita" at the bottom, send Sandro Folco your PC code (the "Scrivi l'email" button prepares the message), paste
+the code you receive in the same window and click "Attiva". You can also ask for it right away.
+
+From 0.9.9 on, the program **updates itself**: when a new version is out, the "AGGIORNA" (update) button appears, and it
+downloads only the parts that changed.
 
 The program is not digitally signed, so Windows may show "Windows protected your PC". Click "More info" and then
 "Run anyway".
@@ -73,6 +76,8 @@ The program is not digitally signed, so Windows may show "Windows protected your
 | Tastiera MIDI / Uscita audio | MIDI keyboard / Audio output |
 | Pannello ASIO | ASIO driver panel (buffer and latency) |
 | Attiva / Esci | Activate / Exit |
+| Prova gratuita: restano ... giorni | Free trial: ... days left |
+| Aggiorna adesso / Più tardi | Update now / Later |
 | Cerca stile o BPM | Search by style or BPM |
 | Preferiti / Recenti / Tutti | Favorites / Recent / All |
 | Aggiungi / Cartella / Elimina | Add files / Add a folder / Delete |

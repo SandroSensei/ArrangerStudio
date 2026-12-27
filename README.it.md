@@ -24,13 +24,17 @@ configurare audio, MIDI e strumenti VST, suonare con gli stili e creare uno stil
 
 ## Scarica
 
-Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_0.9.8.zip`
-(circa 100 MB; versione attuale: **0.9.8**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_0.9.9.zip`
+(circa 100 MB; versione attuale: **0.9.9**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Scompattalo dove vuoi (per esempio in Documenti) e avvia `ArrangerStudio.exe`: non serve
 installare niente. Le istruzioni complete sono nel file `LEGGIMI.txt` dentro lo zip.
 
-Al primo avvio il programma mostra il **codice del tuo PC**: mandalo a Sandro Folco (il pulsante "Scrivi l'email"
-prepara il messaggio) e riceverai il **codice di attivazione** gratuito da incollare nella stessa finestra.
+Per **15 giorni** il programma funziona per intero, senza codice. Poi serve un **codice di attivazione**, per ora gratuito:
+premi "Prova gratuita" in basso, manda a Sandro Folco il codice del tuo PC (il pulsante "Scrivi l'email" prepara il
+messaggio) e incolla nella stessa finestra il codice che ricevi. Puoi chiederlo anche subito.
+
+Dalla 0.9.9 il programma **si aggiorna da solo**: quando esce una versione nuova compare il pulsante "AGGIORNA", che
+scarica solo le parti cambiate.
 
 Il programma non ha una firma digitale: Windows può mostrare "PC protetto da Windows". Premi
 "Ulteriori informazioni" e poi "Esegui comunque".
