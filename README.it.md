@@ -22,15 +22,17 @@ Dal primo avvio al primo accordo, soprattutto con le immagini:
 **[Guarda la guida su YouTube](https://youtu.be/P7jx3TsS2eQ)** (circa 7 minuti e mezzo): come scaricarlo e attivarlo,
 configurare audio, MIDI e strumenti VST, suonare con gli stili e creare uno stile da un brano MIDI.
 
+Le guide PDF e il video mostrano ancora l'aspetto precedente del programma.
+
 ## Scarica
 
-Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_0.9.9.zip`
-(circa 100 MB; versione attuale: **0.9.9**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_1.0.1.zip`
+(circa 100 MB; versione attuale: **1.0.1**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Scompattalo dove vuoi (per esempio in Documenti) e avvia `ArrangerStudio.exe`: non serve
 installare niente. Le istruzioni complete sono nel file `LEGGIMI.txt` dentro lo zip.
 
 Per **15 giorni** il programma funziona per intero, senza codice. Poi serve un **codice di attivazione**, per ora gratuito:
-premi "Prova gratuita" in basso, manda a Sandro Folco il codice del tuo PC (il pulsante "Scrivi l'email" prepara il
+premi "Prova gratuita" in alto, manda a Sandro Folco il codice del tuo PC (il pulsante "Scrivi l'email" prepara il
 messaggio) e incolla nella stessa finestra il codice che ricevi. Puoi chiederlo anche subito.
 
 Dalla 0.9.9 il programma **si aggiorna da solo**: quando esce una versione nuova compare il pulsante "AGGIORNA", che
@@ -41,17 +43,18 @@ Il programma non ha una firma digitale: Windows può mostrare "PC protetto da Wi
 
 ## Cosa fa
 
-- Riconosce gli accordi dalla tastiera MIDI (tastiera intera o split), con il cambio sul battito.
-- Intro, Main A-D con un fill ciascuna (premi di nuovo la Main che suona per sentirlo), Break con la velocity, Ending, Sync Start (che si può spegnere), Transpose e Tempo.
+- Riconosce gli accordi dalla tastiera MIDI (tastiera intera o split), con il cambio sul battito. Con la tastiera
+  intera puoi improvvisare sopra l'accordo senza cambiarlo.
+- Intro, Main A-D con un fill ciascuna (premi di nuovo la Main che suona per sentirlo), Break (col pulsante o suonando forte), Ending, Sync Start (che si può spegnere), Transpose, Tempo e Tap.
 - **Melodia**: se la tua tastiera MIDI non ha suoni suoi, può suonare uno dei 128 suoni General MIDI o un tuo plugin VST3 insieme allo
-  stile, solo a destra dello split o su tutta la tastiera, con pedale, pitch bend e modulazione.
+  stile, solo a destra dello split o su tutta la tastiera, con pedale, pitch bend e modulazione (ci sono anche due rotelle sullo schermo).
 - Suoni compresi: il SoundFont GeneralUser GS (tutti gli strumenti General MIDI e i kit di batteria), con
   EQ, compressione, chorus, amplificatore per le chitarre e rotary per l'organo.
 - **SoundFont personali**: aggiungi i tuoi file `.sf2` in ordine di priorità; quello che manca lo suona GeneralUser GS.
 - **Strumenti VST3 facoltativi**: per ogni famiglia di strumenti (batteria, basso, pianoforte, chitarre,
   archi, pad, fiati...) puoi scegliere un tuo plugin, per esempio Kontakt con le tue librerie. Con «Solo stile»
   uno stile può avere un plugin, un kit o un suono tutto suo.
-- Elenco stili con ricerca (nome, cartella o BPM), categorie, Preferiti e Recenti, usabile anche col dito.
+- Elenco degli stili con anteprima, ricerca (nome, cartella o BPM), categorie, Preferiti e Recenti, usabile anche col dito.
 - Mixer per parte, salvato per ogni stile, con il volume della melodia. I cursori si trascinano anche col dito.
 - **Stile da un brano MIDI**: apre un `.mid` o `.kar`, riconosce sezioni, accordi e strumenti e crea uno
   stile fedele al brano o generico.

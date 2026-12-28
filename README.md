@@ -12,6 +12,7 @@ a trial version: see [License](#license).
 
 > **The program is in Italian for now.** Most of the buttons you need to play are the usual ones (INTRO, MAIN A-D,
 > ENDING, START/STOP, TEMPO, TRANSPOSE, MIXER). The others are translated in [Italian buttons](#italian-buttons).
+> The PDF guides and the video still show the previous look of the program.
 
 ## Quick guide (PDF)
 
@@ -28,12 +29,12 @@ a MIDI song.
 
 ## Download
 
-Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_0.9.9.zip`
-(about 100 MB; current version: **0.9.9**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_1.0.1.zip`
+(about 100 MB; current version: **1.0.1**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Unzip it wherever you like (for example in Documents) and start `ArrangerStudio.exe`: there is nothing to install.
 
 For **15 days** the whole program works without a code. After that you need an **activation code**, free for now: click
-"Prova gratuita" at the bottom, send Sandro Folco your PC code (the "Scrivi l'email" button prepares the message), paste
+"Prova gratuita" at the top, send Sandro Folco your PC code (the "Scrivi l'email" button prepares the message), paste
 the code you receive in the same window and click "Attiva". You can also ask for it right away.
 
 From 0.9.9 on, the program **updates itself**: when a new version is out, the "AGGIORNA" (update) button appears, and it
@@ -45,18 +46,19 @@ The program is not digitally signed, so Windows may show "Windows protected your
 ## Getting started
 
 1. Connect your MIDI keyboard and switch it on **before** you start the program.
-2. At the top of the window, choose your keyboard ("Tastiera MIDI") and your audio output ("Uscita audio"). If you have
-   an ASIO driver, choose it: the latency is lower.
-3. Click "Aggiungi" under the style list to add your own style files, or "Cartella" to add a whole folder. Yamaha
-   styles are not included, but three demo styles let you try the program right away.
-4. Pick a style and play a chord: the band starts with you.
+2. Open IMPOSTAZIONI (settings) and choose your keyboard ("Tastiera MIDI") and your audio output ("Uscita audio"). If you
+   have an ASIO driver, choose it: the latency is lower. You only do this once.
+3. Go back to SUONA (play) and click STILI (styles). "Aggiungi file" adds your own style files, "Aggiungi cartella" a whole
+   folder. Yamaha styles are not included, but three demo styles let you try the program right away.
+4. Pick a style, click "Carica" (load) and play a chord: the band starts with you.
 
 ## Features
 
-- Recognizes chords from your MIDI keyboard (full keyboard or split) and changes chord on the beat.
-- Intro, Main A-D with a fill for each one (press the playing Main again to hear it), Break triggered by velocity, Ending, Sync Start (which you can turn off), Transpose and Tempo.
+- Recognizes chords from your MIDI keyboard (full keyboard or split) and changes chord on the beat. On the full keyboard
+  you can improvise above the chord without changing it.
+- Intro, Main A-D with a fill for each one (press the playing Main again to hear it), Break (with its button or by playing hard), Ending, Sync Start (which you can turn off), Transpose, Tempo and Tap.
 - **Melody**: if your MIDI keyboard has no sounds of its own, it can play one of 128 General MIDI sounds or your own VST3 plugin along with
-  the style, on the right side of the split or on the whole keyboard, with sustain pedal, pitch bend and modulation.
+  the style, on the right side of the split or on the whole keyboard, with sustain pedal, pitch bend and modulation (there are two wheels on the screen too).
 - Three original demo styles included (Pop, Ballad and Bossa). Yamaha styles are not included: use your own.
 - Sounds included: the GeneralUser GS SoundFont (all the General MIDI instruments and the drum kits), with EQ,
   compression, chorus, a guitar amp and a rotary speaker for the organ.
@@ -64,7 +66,7 @@ The program is not digitally signed, so Windows may show "Windows protected your
 - **Optional VST3 instruments**: for each instrument family (drums, bass, piano, guitars, strings, pads, winds...) you
   can choose one of your plugins, for example Kontakt with your libraries. With "Solo stile" (this style only), a style
   can have its own plugin, kit or sound.
-- Style list with search (name, folder or BPM), categories, Favorites and Recent. It also works by touch.
+- Style browser with preview, search (name, folder or BPM), categories, Favorites and Recent. It also works by touch.
 - A mixer for each part, saved for every style, with the melody volume too. The sliders work by touch.
 - **Style from a MIDI song**: opens a `.mid` or `.kar` file, recognizes its sections, chords and instruments, and
   creates a style that is either faithful to the song or generic.
@@ -74,21 +76,24 @@ The program is not digitally signed, so Windows may show "Windows protected your
 | In the program | Meaning |
 |---|---|
 | Tastiera MIDI / Uscita audio | MIDI keyboard / Audio output |
-| Pannello ASIO | ASIO driver panel (buffer and latency) |
+| Suona / Impostazioni / Stili | Play / Settings / Styles |
+| Pannello ASIO / Cerca di nuovo | ASIO driver panel (buffer and latency) / Search again |
 | Attiva / Esci | Activate / Exit |
 | Prova gratuita: restano ... giorni | Free trial: ... days left |
 | Aggiorna adesso / Più tardi | Update now / Later |
 | Cerca stile o BPM | Search by style or BPM |
 | Preferiti / Recenti / Tutti | Favorites / Recent / All |
-| Aggiungi / Cartella / Elimina | Add files / Add a folder / Delete |
-| Cartella stili Yamaha | Choose your Yamaha styles folder |
-| Stile da un brano MIDI | Create a style from a MIDI song |
-| Accordi: Tastiera intera / Split | Chords: full keyboard / split |
-| Confine | Split point |
-| Cambio: Subito / Al battito / Al mezzo battito | Chord change: at once / on the beat / on the half beat |
-| Break: Con la velocity, da | Break: triggered by velocity, from |
-| Melodia disattivata / Melodia attiva | Melody off / Melody on |
-| Effetti | Effects |
+| Carica / Chiudi | Load / Close |
+| Aggiungi file / Aggiungi cartella / Elimina | Add files / Add a folder / Delete |
+| Cambia cartella | Choose your styles folder |
+| Crea da MIDI | Create a style from a MIDI song |
+| Accordi: Split / Full | Chords: split / full keyboard |
+| Punto di split | Split point |
+| Cambio accordo: Subito / Al battito / Mezzo battito | Chord change: at once / on the beat / on the half beat |
+| Break con la forza | Break triggered by velocity |
+| Melodia / Cambia suono | Melody / Change sound |
+| Effetti: accesi / spenti | Effects: on / off |
+| Cerca aggiornamenti | Check for updates |
 | Solo stile (VST window) | This style only |
 
 ## Requirements
