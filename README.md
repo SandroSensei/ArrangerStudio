@@ -12,7 +12,7 @@ a trial version: see [License](#license).
 
 > **The program is in Italian for now.** Most of the buttons you need to play are the usual ones (INTRO, MAIN A-D,
 > ENDING, START/STOP, TEMPO, TRANSPOSE, MIXER). The others are translated in [Italian buttons](#italian-buttons).
-> The PDF guides and the video still show the previous look of the program.
+> The video guide still shows the previous look of the program.
 
 ## Quick guide (PDF)
 

@@ -22,7 +22,7 @@ Dal primo avvio al primo accordo, soprattutto con le immagini:
 **[Guarda la guida su YouTube](https://youtu.be/P7jx3TsS2eQ)** (circa 7 minuti e mezzo): come scaricarlo e attivarlo,
 configurare audio, MIDI e strumenti VST, suonare con gli stili e creare uno stile da un brano MIDI.
 
-Le guide PDF e il video mostrano ancora l'aspetto precedente del programma.
+La guida video mostra ancora l'aspetto precedente del programma.
 
 ## Scarica
 
