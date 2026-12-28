@@ -17,12 +17,10 @@ Dal primo avvio al primo accordo, soprattutto con le immagini:
 
 ## Guida video
 
-[![Guarda la guida video di ArrangerStudio su YouTube](https://img.youtube.com/vi/P7jx3TsS2eQ/hqdefault.jpg)](https://youtu.be/P7jx3TsS2eQ)
+[![Guarda la guida video di ArrangerStudio su YouTube](https://img.youtube.com/vi/2yTqYRLJ44I/maxresdefault.jpg)](https://youtu.be/2yTqYRLJ44I)
 
-**[Guarda la guida su YouTube](https://youtu.be/P7jx3TsS2eQ)** (circa 7 minuti e mezzo): come scaricarlo e attivarlo,
-configurare audio, MIDI e strumenti VST, suonare con gli stili e creare uno stile da un brano MIDI.
-
-La guida video mostra ancora l'aspetto precedente del programma.
+**[Guarda la guida su YouTube](https://youtu.be/2yTqYRLJ44I)** (circa 5 minuti e mezzo): come scaricarlo e avviarlo,
+configurare audio e MIDI, suonare con gli stili, aggiungere i tuoi suoni e creare uno stile da un brano MIDI.
 
 ## Scarica
 

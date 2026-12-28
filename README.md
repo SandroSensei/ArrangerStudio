@@ -12,7 +12,6 @@ a trial version: see [License](#license).
 
 > **The program is in Italian for now.** Most of the buttons you need to play are the usual ones (INTRO, MAIN A-D,
 > ENDING, START/STOP, TEMPO, TRANSPOSE, MIXER). The others are translated in [Italian buttons](#italian-buttons).
-> The video guide still shows the previous look of the program.
 
 ## Quick guide (PDF)
 
@@ -21,11 +20,11 @@ From the first start to your first chord, mostly with pictures. It translates th
 
 ## Video guide
 
-[![Watch the ArrangerStudio video guide on YouTube](https://img.youtube.com/vi/P7jx3TsS2eQ/hqdefault.jpg)](https://youtu.be/P7jx3TsS2eQ)
+[![Watch the ArrangerStudio video guide on YouTube](https://img.youtube.com/vi/2yTqYRLJ44I/maxresdefault.jpg)](https://youtu.be/2yTqYRLJ44I)
 
-**[Watch the guide on YouTube](https://youtu.be/P7jx3TsS2eQ)** (about seven and a half minutes, in Italian): how to
-download and activate the program, set up audio, MIDI and VST instruments, play with styles and create a style from
-a MIDI song.
+**[Watch the guide on YouTube](https://youtu.be/2yTqYRLJ44I)** (about five and a half minutes, in Italian with English subtitles):
+how to download and start the program, set up audio and MIDI, play with styles, add your own sounds and create a style
+from a MIDI song.
 
 ## Download
 
