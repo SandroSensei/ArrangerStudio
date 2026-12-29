@@ -26,10 +26,16 @@ From the first start to your first chord, mostly with pictures. It translates th
 how to download and start the program, set up audio and MIDI, play with styles, add your own sounds and create a style
 from a MIDI song.
 
+## New in beta
+
+In 1.2 the **song sheet** follows the chords you play, you can assign the controls to the **buttons on your keyboard**, and
+there is **Sync Stop**. We are still testing them: if something goes wrong, write to us.
+**[Video](https://youtu.be/YCdfs2IvHzs)** (in Italian with English subtitles) · **[What's new (PDF)](https://www.arrangerstudio.it/guide/arrangerstudio-whats-new-en.pdf)**
+
 ## Download
 
-Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_1.0.1.zip`
-(about 100 MB; current version: **1.0.1**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_1.2.4.zip`
+(about 110 MB; current version: **1.2.4**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Unzip it wherever you like (for example in Documents) and start `ArrangerStudio.exe`: there is nothing to install.
 
 For **15 days** the whole program works without a code. After that you need an **activation code**, free for now: click
@@ -58,6 +64,9 @@ The program is not digitally signed, so Windows may show "Windows protected your
 - Intro, Main A-D with a fill for each one (press the playing Main again to hear it), Break (with its button or by playing hard), Ending, Sync Start (which you can turn off), Transpose, Tempo and Tap.
 - **Melody**: if your MIDI keyboard has no sounds of its own, it can play one of 128 General MIDI sounds or your own VST3 plugin along with
   the style, on the right side of the split or on the whole keyboard, with sustain pedal, pitch bend and modulation (there are two wheels on the screen too).
+- **Song sheets** (beta): lyrics and chords from a PDF or a text; the sheet moves on with the chords you play.
+- **MIDI buttons** (beta): Main, Intro, Ending, Break and the other controls from buttons, pads or pedals.
+- **Sync Stop** (beta), and on the full keyboard the **sustain pedal** reads arpeggios too (beta).
 - Three original demo styles included (Pop, Ballad and Bossa). Yamaha styles are not included: use your own.
 - Sounds included: the GeneralUser GS SoundFont (all the General MIDI instruments and the drum kits), with EQ,
   compression, chorus, a guitar amp and a rotary speaker for the organ.
@@ -93,6 +102,13 @@ The program is not digitally signed, so Windows may show "Windows protected your
 | Melodia / Cambia suono | Melody / Change sound |
 | Effetti: accesi / spenti | Effects: on / off |
 | Cerca aggiornamenti | Check for updates |
+| Spartito / Canzoni | Song sheet / Songs |
+| Apri file / Incolla / Correggi | Open a file / Paste / Edit |
+| Segui / Poi | Follow my chords / Next chord |
+| Tonalità / Testo | Key / Text size |
+| Associa / Togli stile | Link this style / Remove the link |
+| Assegna i pulsanti / Impara | Assign the MIDI buttons / Learn |
+| Pedale negli accordi | Sustain pedal helps chord recognition |
 | Solo stile (VST window) | This style only |
 
 ## Requirements
@@ -116,7 +132,7 @@ law allows it. It is provided "as is", without any warranty. This is only a summ
 ## Credits
 
 Sounds: GeneralUser GS by S. Christian Collins. Components: NAudio, Material Design In XAML Toolkit,
-CommunityToolkit.Mvvm, VST 3 SDK. Details in [CREDITI E LICENZE.txt](CREDITI%20E%20LICENZE.txt).
+CommunityToolkit.Mvvm, PdfPig, VST 3 SDK. Details in [CREDITI E LICENZE.txt](CREDITI%20E%20LICENZE.txt).
 
 Yamaha, Kontakt and VST are trademarks of their respective owners; ArrangerStudio is not affiliated with them.
 

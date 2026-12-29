@@ -22,10 +22,16 @@ Dal primo avvio al primo accordo, soprattutto con le immagini:
 **[Guarda la guida su YouTube](https://youtu.be/2yTqYRLJ44I)** (circa 5 minuti e mezzo): come scaricarlo e avviarlo,
 configurare audio e MIDI, suonare con gli stili, aggiungere i tuoi suoni e creare uno stile da un brano MIDI.
 
+## Novità in beta
+
+Nella 1.2 lo **spartito** segue gli accordi che suoni, i comandi si assegnano ai **pulsanti della tua tastiera** e c'è il
+**Sync Stop**. Le stiamo ancora provando: se qualcosa non va, scrivici.
+**[Video](https://youtu.be/YCdfs2IvHzs)** · **[Guida alle novità (PDF)](https://www.arrangerstudio.it/guide/arrangerstudio-novita-it.pdf)**
+
 ## Scarica
 
-Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_1.0.1.zip`
-(circa 100 MB; versione attuale: **1.0.1**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Vai su **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** e scarica `ArrangerStudio_1.2.4.zip`
+(circa 110 MB; versione attuale: **1.2.4**, con le [novità](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Scompattalo dove vuoi (per esempio in Documenti) e avvia `ArrangerStudio.exe`: non serve
 installare niente. Le istruzioni complete sono nel file `LEGGIMI.txt` dentro lo zip.
 
@@ -46,6 +52,9 @@ Il programma non ha una firma digitale: Windows può mostrare "PC protetto da Wi
 - Intro, Main A-D con un fill ciascuna (premi di nuovo la Main che suona per sentirlo), Break (col pulsante o suonando forte), Ending, Sync Start (che si può spegnere), Transpose, Tempo e Tap.
 - **Melodia**: se la tua tastiera MIDI non ha suoni suoi, può suonare uno dei 128 suoni General MIDI o un tuo plugin VST3 insieme allo
   stile, solo a destra dello split o su tutta la tastiera, con pedale, pitch bend e modulazione (ci sono anche due rotelle sullo schermo).
+- **Spartito** (beta): testo e accordi da un PDF o da un testo; il foglio va avanti con gli accordi che suoni.
+- **Pulsanti MIDI** (beta): Main, Intro, Ending, Break e gli altri comandi dai pulsanti, dai pad o dai pedali.
+- **Sync Stop** (beta), e con la tastiera intera il **pedale** legge anche gli arpeggi (beta).
 - Suoni compresi: il SoundFont GeneralUser GS (tutti gli strumenti General MIDI e i kit di batteria), con
   EQ, compressione, chorus, amplificatore per le chitarre e rotary per l'organo.
 - **SoundFont personali**: aggiungi i tuoi file `.sf2` in ordine di priorità; quello che manca lo suona GeneralUser GS.
@@ -74,7 +83,7 @@ Se l'audio si ferma per un errore, allega il file `%TEMP%\ArrangerStudio.log`.
 ## Crediti
 
 Suoni: GeneralUser GS di S. Christian Collins. Componenti: NAudio, Material Design In XAML Toolkit,
-CommunityToolkit.Mvvm, VST 3 SDK. Dettagli in [CREDITI E LICENZE.txt](CREDITI%20E%20LICENZE.txt).
+CommunityToolkit.Mvvm, PdfPig, VST 3 SDK. Dettagli in [CREDITI E LICENZE.txt](CREDITI%20E%20LICENZE.txt).
 
 Yamaha, Kontakt e VST sono marchi dei rispettivi proprietari; ArrangerStudio non è affiliato con loro.
 
