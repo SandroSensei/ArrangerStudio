@@ -26,12 +26,32 @@ From the first start to your first chord, mostly with pictures. It translates th
 how to download and start the program, set up audio and MIDI, play with styles, add your own sounds and create a style
 from a MIDI song.
 
+## What makes it different
+
+**Play the piano as you always do.** On the full keyboard you play the chord with one hand, wherever you like. You can
+improvise above it and the chord stays put. With the sustain pedal it understands arpeggios too (beta).
+
+**Break On Velocity.** Hit a key of the chord harder and the drums play the break until the end of the bar. No button to
+look for. How hard is up to you.
+
+**It understands Yamaha Mega Voices.** Many styles are written for special guitars and basses that play odd notes with
+ordinary sounds. ArrangerStudio recognizes them, gives them to the right instrument and leaves out the stray noises. They
+are not the original Yamaha sounds, but the part sounds like a guitar again.
+
+**The song sheet follows you (beta).** Open lyrics and chords, play, and the sheet moves on with you. If you make a
+mistake, it waits. You can also link a style to each song and open them together.
+
+**From a MIDI song to a style.** Open a `.mid` or `.kar` file: it finds the sections, chords and instruments and makes a
+style that follows your chords. Faithful to the song or generic.
+
+**Every style remembers.** Volumes, sounds and plugins stay as you left them, style by style.
+
 ## New in beta
 
 Since 1.3 it also plays **Korg Pa styles**: add a `.STY` bank and all its styles appear in the list.
 Since 1.2 the **song sheet** follows the chords you play, you can assign the controls to the **buttons on your keyboard**, and
 there is **Sync Stop**. We are still testing them: if something goes wrong, write to us.
-**[Video](https://youtu.be/YCdfs2IvHzs)** (in Italian with English subtitles) · **[What's new (PDF)](https://www.arrangerstudio.it/guide/arrangerstudio-whats-new-en.pdf)**
+**[Video](https://youtu.be/YCdfs2IvHzs)** (in Italian with English subtitles) · they are all in the [PDF guide](https://www.arrangerstudio.it/guide/arrangerstudio-guide-en.pdf).
 
 ## Download
 
@@ -62,7 +82,7 @@ The program is not digitally signed, so Windows may show "Windows protected your
 
 - Recognizes chords from your MIDI keyboard (full keyboard or split) and changes chord on the beat. On the full keyboard
   you can improvise above the chord without changing it.
-- Intro, Main A-D with a fill for each one (press the playing Main again to hear it), Break (with its button or by playing hard), Ending, Sync Start (which you can turn off), Transpose, Tempo and Tap.
+- Intro, Main A-D with a fill for each one (press the playing Main again to hear it), Break (with its button or by playing hard: **Break On Velocity**), Ending, Sync Start (which you can turn off), Transpose, Tempo and Tap.
 - **Melody**: if your MIDI keyboard has no sounds of its own, it can play one of 128 General MIDI sounds or your own VST3 plugin along with
   the style, on the right side of the split or on the whole keyboard, with sustain pedal, pitch bend and modulation (there are two wheels on the screen too).
 - **Korg Pa styles** (beta): each `.STY` bank appears in the list with all its styles.
