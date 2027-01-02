@@ -4,7 +4,7 @@
 
 🇮🇹 [Leggi in italiano](README.it.md)
 
-An arranger for Windows: it plays **Yamaha styles** (`.sty`, `.prs`, `.sst`...) and **Korg Pa styles** (`.STY`) following the chords you play
+An arranger for Windows: it plays **Yamaha styles** (`.sty`, `.prs`, `.sst`...) and **Korg Pa styles** (`.STY`, `.stg`) following the chords you play
 on a MIDI keyboard, with intros, Main A-D variations, fills, breaks and endings.
 
 This page only holds the **versions to download** (the source code is not public). ArrangerStudio is free and is
@@ -49,14 +49,15 @@ style that follows your chords. Faithful to the song or generic.
 ## New in beta
 
 Since 1.3 it also plays **Korg Pa styles**: add a `.STY` bank and all its styles appear in the list.
+Since 1.3.2 it reads many more banks, and **Pa5X** styles (`.stg`) too.
 Since 1.2 the **song sheet** follows the chords you play, you can assign the controls to the **buttons on your keyboard**, and
 there is **Sync Stop**. We are still testing them: if something goes wrong, write to us.
 **[Video](https://youtu.be/YCdfs2IvHzs)** (in Italian with English subtitles) · they are all in the [PDF guide](https://www.arrangerstudio.it/guide/arrangerstudio-guide-en.pdf).
 
 ## Download
 
-Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_1.3.1.zip`
-(about 110 MB; current version: **1.3.1**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
+Go to **[Releases](https://github.com/SandroSensei/ArrangerStudio/releases)** and download `ArrangerStudio_1.3.2.zip`
+(about 110 MB; current version: **1.3.2**, see [what's new](https://github.com/SandroSensei/ArrangerStudio/releases/latest)).
 Unzip it wherever you like (for example in Documents) and start `ArrangerStudio.exe`: there is nothing to install.
 
 For **15 days** the whole program works without a code. After that you need an **activation code**, free for now: click
@@ -85,7 +86,7 @@ The program is not digitally signed, so Windows may show "Windows protected your
 - Intro, Main A-D with a fill for each one (press the playing Main again to hear it), Break (with its button or by playing hard: **Break On Velocity**), Ending, Sync Start (which you can turn off), Transpose, Tempo and Tap.
 - **Melody**: if your MIDI keyboard has no sounds of its own, it can play one of 128 General MIDI sounds or your own VST3 plugin along with
   the style, on the right side of the split or on the whole keyboard, with sustain pedal, pitch bend and modulation (there are two wheels on the screen too).
-- **Korg Pa styles** (beta): each `.STY` bank appears in the list with all its styles.
+- **Korg Pa styles** (beta): each `.STY` bank appears in the list with all its styles; Pa5X styles (`.stg`) can be added one by one or as a folder.
 - **Song sheets** (beta): lyrics and chords from a PDF or a text; the sheet moves on with the chords you play.
 - **MIDI buttons** (beta): Main, Intro, Ending, Break and the other controls from buttons, pads or pedals.
 - **Sync Stop** (beta), and on the full keyboard the **sustain pedal** reads arpeggios too (beta).
